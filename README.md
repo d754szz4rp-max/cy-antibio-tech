@@ -18,11 +18,11 @@ cy-antibio-tech/
 
 ## How to run
 
-1. Install Python [version] and matplotlib (`pip install matplotlib`).
+1. Install Python and matplotlib (`pip install matplotlib`).
 2. Copy the CSV file into the `input/` folder.
 3. In `main.py`, change the line `INPUT_FILE = "input/data_small.csv"` to the name of your file.
-4. Run `main.py` from the project fol
-5. 
+4. Run `main.py` from the project folder ('python main.py', or the Run button in Spyder with ' cy-antibio-tech' as the working directory).
+
 ## Generated results
 
 In `images/`:
@@ -48,7 +48,6 @@ Values are separated by semicolons.
 
 ## Credits
 
-Program written by [your name] and [your partner's name] for the CY-Antibio-Tech project (préING2, 2026-2027).
-An AI assistant (Claude) was used to understand and correct the code (relative paths, folders, CSV files, box colours).
+Program written by KOUOH ELOMBO Lévi. for the CY-Antibio-Tech project (préING2, 2026-2027).
 Documentation used: https://matplotlib.org/
 
